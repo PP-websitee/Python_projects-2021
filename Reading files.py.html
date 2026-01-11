@@ -1,0 +1,40 @@
+<html>
+<head>
+<title>Reading files.py</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #ebebeb;}
+.s1 { color: #54b33e;}
+.s2 { color: #ed864a; font-weight: bold;}
+.s3 { color: #cc7832;}
+.s4 { color: #7ec3e6;}
+</style>
+</head>
+<body bgcolor="#131314">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Reading files.py</font>
+</center></td></tr></table>
+<pre>
+
+<span class="s0">English_5_words_file = open(</span><span class="s1">&quot;English 5 words.txt&quot;</span><span class="s2">, </span><span class="s1">&quot;r&quot;</span><span class="s0">)</span>
+<span class="s3">for </span><span class="s0">word </span><span class="s3">in </span><span class="s0">English_5_words_file.readlines():</span>
+    <span class="s0">print(word)</span>
+<span class="s0">English_5_words_file.close()</span>
+
+<span class="s4"># r is read only</span>
+<span class="s4"># w is write new info and existing info</span>
+<span class="s4"># a is append, this can only add new info, cant change any old info</span>
+<span class="s4"># r+ is reading and writing</span>
+
+<span class="s4"># to close the file you use the command of .close()</span>
+<span class="s4"># to read a file you use the command of .readable() and this is gonna return a boolean value whether we can read or not</span>
+<span class="s4"># to see all the information of a file you use the command called .read() this is gonna spit out all the information in the run console</span>
+<span class="s4"># to read a individual line of a file you use the command called .readline(). One of these commands mean the first line of your program will be read.</span>
+<span class="s4"># two lines of this command means the first two lines of your file will be read</span>
+<span class="s4"># to make a list you have to add an s to the .readline() command. To acess a line of this list you have to add [] and between them you add the index number</span>
+
+</pre>
+</body>
+</html>

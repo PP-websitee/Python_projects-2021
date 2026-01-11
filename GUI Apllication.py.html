@@ -1,0 +1,32 @@
+<html>
+<head>
+<title>GUI Apllication.py</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #cc7832;}
+.s1 { color: #ebebeb;}
+.s2 { color: #54b33e;}
+.s3 { color: #ed864a; font-weight: bold;}
+.s4 { color: #33ccff; font-weight: bold;}
+</style>
+</head>
+<body bgcolor="#131314">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+GUI Apllication.py</font>
+</center></td></tr></table>
+<pre><span class="s0">from </span><span class="s1">tkinter </span><span class="s0">import</span><span class="s1">*</span>
+
+<span class="s1">cal=Tk()</span>
+<span class="s1">cal.title(</span><span class="s2">&quot;Calculator&quot;</span><span class="s1">)</span>
+<span class="s1">operator=</span><span class="s2">&quot;&quot;</span>
+<span class="s1">text_Input =StringVar()</span>
+
+<span class="s1">txtDisplay= Entry(cal</span><span class="s3">, </span><span class="s1">font=(</span><span class="s2">'ariel'</span><span class="s3">, </span><span class="s4">20</span><span class="s3">, </span><span class="s2">'bold'</span><span class="s1">)</span><span class="s3">, </span><span class="s1">textvariable=text_Input</span><span class="s3">, </span><span class="s1">bd=</span><span class="s4">30</span><span class="s3">, </span><span class="s1">insertwidth=</span><span class="s4">4</span><span class="s3">,</span>
+                  <span class="s1">bg=</span><span class="s2">&quot;power blue&quot;</span><span class="s3">, </span><span class="s1">justify=</span><span class="s2">'right'</span><span class="s1">).grid(columnspan=</span><span class="s4">4</span><span class="s1">)</span>
+<span class="s1">cal.mainloop()</span>
+
+</pre>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<html>
+<head>
+<title>Challenge 2.py</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #ebebeb;}
+.s1 { color: #7ec3e6;}
+.s2 { color: #54b33e;}
+.s3 { color: #33ccff; font-weight: bold;}
+.s4 { color: #cc7832;}
+</style>
+</head>
+<body bgcolor="#131314">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Challenge 2.py</font>
+</center></td></tr></table>
+<pre>
+<span class="s1">##which_sort = input(&quot; Do you want selection sort or insertion sort: &quot;)</span>
+ <span class="s1">#if which_sort == &quot;Selection sort&quot;:</span>
+  <span class="s1">#  Selection</span>
+ <span class="s1">#else:</span>
+ <span class="s1">#    Insertion_sort()</span>
+<span class="s1">#</span>
+<span class="s1">#def Selection_sort(Selection):</span>
+<span class="s1">#character_num = (int)(input(&quot;How many numbers do you want to sort: &quot;))</span>
+<span class="s1">#print(&quot;Insert your numbers: &quot;)</span>
+<span class="s1">#counter= 0</span>
+
+<span class="s1">#unsorted_numbers=['']*(character_num)</span>
+
+<span class="s1">#while counter != character_num:</span>
+ <span class="s1">#   unsorted_numbers[counter]=input()</span>
+  <span class="s1">#  counter+=1</span>
+<span class="s1">#print(unsorted_numbers)</span>
+
+<span class="s1">#counter = 0</span>
+
+<span class="s1">#while counter &lt; character_num:</span>
+<span class="s1">#   inner_loop_counter = counter +1</span>
+<span class="s1">#</span>
+<span class="s1">#   while inner_loop_counter != character_num:</span>
+<span class="s1">#        if unsorted_numbers[inner_loop_counter] &lt; unsorted_numbers[counter]:</span>
+<span class="s1">#           temp = unsorted_numbers[inner_loop_counter]</span>
+<span class="s1">#            unsorted_numbers[inner_loop_counter]=unsorted_numbers[counter]</span>
+ <span class="s1">#           unsorted_numbers[counter] = temp</span>
+  <span class="s1">#      inner_loop_counter += 1</span>
+   <span class="s1"># counter += 1</span>
+
+<span class="s1">#print(unsorted_numbers)</span>
+
+
+<span class="s1"># shift down arrow will seltct everything</span>
+
+
+
+
+<span class="s1">#def Insertion_sort(Insertion):</span>
+
+<span class="s0">no_of_items = (int)(input(</span><span class="s2">&quot;What is the number of items you want to add : &quot;</span><span class="s0">))</span>
+<span class="s0">items_list=[</span><span class="s2">''</span><span class="s0">]*(no_of_items)</span>
+<span class="s0">print (</span><span class="s2">&quot;Insert your numbers: &quot;</span><span class="s0">)</span>
+<span class="s0">counter1= </span><span class="s3">0</span>
+<span class="s4">while </span><span class="s0">counter1 != no_of_items:</span>
+    <span class="s0">items_list[counter1]=int(input())</span>
+    <span class="s0">counter1+=</span><span class="s3">1</span>
+
+
+<span class="s0">number_find = (int)(input(</span><span class="s2">&quot;What is the number you want to find in the list: &quot;</span><span class="s0">))</span>
+
+<span class="s0">How_much_times_num_has_appeared = </span><span class="s3">0</span>
+
+<span class="s0">counter1= </span><span class="s3">0</span>
+
+<span class="s4">while </span><span class="s0">counter1 &lt; no_of_items:</span>
+    <span class="s4">if </span><span class="s0">items_list[counter1] == number_find:</span>
+        <span class="s0">How_much_times_num_has_appeared = How_much_times_num_has_appeared +</span><span class="s3">1</span>
+
+    <span class="s0">counter1 = counter1 + </span><span class="s3">1</span>
+
+<span class="s1">#while items_list[counter1] != number_find:</span>
+<span class="s1">#    counter1 +=1</span>
+
+<span class="s1">#print(&quot;The number is present &quot; + str(How_much_times_num_has_appeared) + &quot; times in the list&quot;)</span>
+
+<span class="s4">if </span><span class="s0">How_much_times_num_has_appeared &gt; </span><span class="s3">0 </span><span class="s0">:</span>
+    <span class="s0">print(</span><span class="s2">&quot;The number is in the list and it has come &quot; </span><span class="s0">+ str(How_much_times_num_has_appeared) + </span><span class="s2">&quot; times &quot;</span><span class="s0">)</span>
+<span class="s4">else</span><span class="s0">:</span>
+    <span class="s0">print(</span><span class="s2">&quot;The number you asked for is not on the list&quot;</span><span class="s0">)</span>
+
+
+
+
+<span class="s1"># Flaw in my idea:</span>
+<span class="s1"># Every number it adds 1 which makes 2,3,4,5,6,7,...(how much ever numbers you have)</span>
+<span class="s1"># 03-04-21 FLAW ERADICATED</span>
+
+
+<span class="s0">num_change = int(input(</span><span class="s2">&quot;Which number do you want to change: &quot;</span><span class="s0">))</span>
+<span class="s0">num_change_with = int(input(</span><span class="s2">&quot;Which number do you want to change the number with in the list: &quot;</span><span class="s0">))</span>
+<span class="s0">counter1 = </span><span class="s3">0</span>
+
+<span class="s4">while </span><span class="s0">num_change_with != items_list[counter1]:</span>
+    <span class="s0">counter1 +=</span><span class="s3">1</span>
+
+<span class="s0">new_items_list : items_list[counter1] =  num_change</span>
+
+<span class="s0">print(new_items_list)</span>
+
+
+
+</pre>
+</body>
+</html>

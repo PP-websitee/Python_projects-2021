@@ -1,0 +1,38 @@
+<html>
+<head>
+<title>pygame.py</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #cc7832;}
+.s1 { color: #ebebeb;}
+.s2 { color: #33ccff; font-weight: bold;}
+.s3 { color: #ed864a; font-weight: bold;}
+</style>
+</head>
+<body bgcolor="#131314">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+pygame.py</font>
+</center></td></tr></table>
+<pre><span class="s0">import </span><span class="s1">pygame</span>
+<span class="s0">import </span><span class="s1">sys</span>
+
+<span class="s1">pygame.init()</span>
+
+<span class="s1">HEIGHT = </span><span class="s2">600</span>
+<span class="s1">WIDTH = </span><span class="s2">800</span>
+
+<span class="s1">screen = pygame.display.set_mode((WIDTH</span><span class="s3">,</span><span class="s1">HEIGHT))</span>
+
+<span class="s1">game_over = </span><span class="s0">False</span>
+
+<span class="s0">while not </span><span class="s1">game_over:</span>
+
+   <span class="s0">for </span><span class="s1">event </span><span class="s0">in </span><span class="s1">pygame.event.get():</span>
+
+       <span class="s0">if </span><span class="s1">event.type == pygame.QUIT:</span>
+           <span class="s1">sys.exit()</span>
+</pre>
+</body>
+</html>

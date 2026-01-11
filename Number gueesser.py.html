@@ -1,0 +1,54 @@
+<html>
+<head>
+<title>Number gueesser.py</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #cc7832;}
+.s1 { color: #ebebeb;}
+.s2 { color: #54b33e;}
+.s3 { color: #33ccff; font-weight: bold;}
+.s4 { color: #ed864a; font-weight: bold;}
+</style>
+</head>
+<body bgcolor="#131314">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Number gueesser.py</font>
+</center></td></tr></table>
+<pre><span class="s0">import </span><span class="s1">random</span>
+
+
+<span class="s1">SecretUsernumber = (int)(input(</span><span class="s2">&quot;Type of a whole number between -100000 to 100000 : &quot;</span><span class="s1">))</span>
+<span class="s1">ComputerGuess = </span><span class="s3">0</span>
+<span class="s1">GuessCount = </span><span class="s3">0</span>
+
+
+<span class="s0">while </span><span class="s1">ComputerGuess != SecretUsernumber:</span>
+    <span class="s1">ComputerGuess = random.randint(-</span><span class="s3">100000</span><span class="s4">,</span><span class="s3">100000</span><span class="s1">)</span>
+    <span class="s1">print(ComputerGuess)</span>
+    <span class="s1">GuessCount = GuessCount+</span><span class="s3">1</span>
+
+
+<span class="s0">if </span><span class="s1">ComputerGuess == SecretUsernumber:</span>
+        <span class="s1">print(</span><span class="s2">&quot;I have guessed your number!&quot;</span><span class="s1">)</span>
+        <span class="s1">print(</span><span class="s2">&quot;I have taken : &quot; </span><span class="s1">+ str(GuessCount) + </span><span class="s2">&quot; guesses&quot;</span><span class="s1">)</span>
+
+<span class="s0">if </span><span class="s1">SecretUsernumber &gt;= ComputerGuess </span><span class="s0">and </span><span class="s1">ComputerGuess&lt;= SecretUsernumber:</span>
+    <span class="s1">print(</span><span class="s2">&quot;Try again!&quot;</span><span class="s1">)</span>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</pre>
+</body>
+</html>

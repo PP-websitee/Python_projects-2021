@@ -1,0 +1,50 @@
+<html>
+<head>
+<title>Guessing pie.py</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #ebebeb;}
+.s1 { color: #cc7832;}
+.s2 { color: #33ccff; font-weight: bold;}
+.s3 { color: #ed864a; font-weight: bold;}
+</style>
+</head>
+<body bgcolor="#131314">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Guessing pie.py</font>
+</center></td></tr></table>
+<pre>
+
+<span class="s1">import </span><span class="s0">random</span>
+
+<span class="s1">def </span><span class="s0">estimate_pi(n):</span>
+    <span class="s0">num_point_cirle =</span><span class="s2">0</span>
+    <span class="s0">num_point_total = </span><span class="s2">0</span>
+    <span class="s1">for </span><span class="s0">_ </span><span class="s1">in </span><span class="s0">range(n):</span>
+        <span class="s0">x = random.uniform(</span><span class="s2">0</span><span class="s3">,</span><span class="s2">1</span><span class="s0">)</span>
+        <span class="s0">y= random.uniform(</span><span class="s2">0</span><span class="s3">,</span><span class="s2">1</span><span class="s0">)</span>
+        <span class="s0">distance = x ** </span><span class="s2">2 </span><span class="s0">+ y**</span><span class="s2">2</span>
+        <span class="s1">if </span><span class="s0">distance &lt;= </span><span class="s2">1</span><span class="s0">:</span>
+            <span class="s0">num_point_cirle+=</span><span class="s2">1</span>
+        <span class="s0">num_point_total += </span><span class="s2">1</span>
+
+    <span class="s1">return </span><span class="s2">4 </span><span class="s0">* num_point_cirle/num_point_total</span>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</pre>
+</body>
+</html>

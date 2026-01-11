@@ -1,0 +1,33 @@
+<html>
+<head>
+<title>try and except.py</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #ebebeb;}
+.s1 { color: #cc7832;}
+.s2 { color: #33ccff; font-weight: bold;}
+.s3 { color: #54b33e;}
+</style>
+</head>
+<body bgcolor="#131314">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+try and except.py</font>
+</center></td></tr></table>
+<pre>
+
+
+
+<span class="s1">try</span><span class="s0">:</span>
+    <span class="s0">answer= </span><span class="s2">10</span><span class="s0">/</span><span class="s2">0</span>
+    <span class="s0">number = int(input(</span><span class="s3">&quot;Enter a number: &quot;</span><span class="s0">))</span>
+    <span class="s0">print(number)</span>
+
+<span class="s1">except </span><span class="s0">ZeroDivisionError </span><span class="s1">as </span><span class="s0">err:</span>
+    <span class="s0">print(err)</span>
+
+<span class="s1">except </span><span class="s0">ValueError:</span>
+    <span class="s0">print(</span><span class="s3">&quot;invalid input&quot;</span><span class="s0">)</span></pre>
+</body>
+</html>
